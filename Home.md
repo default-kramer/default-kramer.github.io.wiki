@@ -105,7 +105,7 @@ Here is a compendium of all info related to editing this game's files. Most of h
 
 ## File Structure:
 
-###[Documented by BenXC. Numbers vary between versions.](https://mega.nz/file/7yRRBIAa#vvKoh4G6SMQQyoc10_ZhfVKt99lhpGdWlmQyzwb5QPA)
+### [Documented by BenXC. Numbers vary between versions.](https://mega.nz/file/7yRRBIAa#vvKoh4G6SMQQyoc10_ZhfVKt99lhpGdWlmQyzwb5QPA)
 `I have an extended notepad with more files identified`
 
 ## Reading/Editing files:

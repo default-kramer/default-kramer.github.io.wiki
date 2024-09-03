@@ -12,6 +12,10 @@ The save data is stored in different files:
 * STGDATXX.BIN : Saves island info. Each island has its own ID (List below). It holds information like gratitude points, weather, time, blocks, chunk number, and more.
 * AUTOCMNDAT.BIN, AUTOSTGDAT.BIN : Autosave. Functions the exact same way as normal saves do.
 
+Here's the list of IDs for the STGDAT files:
+- [Source](https://gbatemp.net/threads/dragon-quest-builders-2-save-editor-pc-steam.558947/post-10450205)
+`add image?`
+
 ## How the game files work
 
 The game has 3 main components. The BGM folder with the sound files, the LINKDATA.IDX, and LINKDATA.BIN.
@@ -52,6 +56,9 @@ There are 3 programs. Each one edits a different type of file from the save.
 **NPC Color ID Reference (by [Sapphire645](https://github.com/Sapphire645))**
 * [Spreadsheet (incomplete as of right now)](https://gbatemp.net/threads/dragon-quest-builders-2-save-editor-pc-steam.558947/post-10456898)
 
+**Special items list**
+* https://drive.google.com/file/d/1diJ3sDOwkZy73-UEFoE7jGkrEgWjYzcr/view
+
 ## 2. [Default-Kramer](https://github.com/turtle-insect)'s Hermit's Heresy tools
 Allows you to edit the STGDAT files using drawing programs for big scale island modification.`Add here whichever description you'd like, since I'm sure you know your program far more than what I could ever know ^-^`
 
@@ -72,9 +79,14 @@ Updated version of the chunk editor with more features.
 **Some additional links alongside this**
 * [Images of all blocks and their IDs](https://www.tumblr.com/sapphire-rb/751291945137078272/all-of-dqb2s-blocks-with-their-ids)
 
+## 4. Minimap Exporter
+Not a save editor per say, but it is a save extracting tool. Gets all of the minimaps extracted in high quality.
+
+### Main Program: https://github.com/Sapphire645/DQB2MinimapExporter
+
 # Process editors
 
-## 4. [Turtle-Insect](https://github.com/turtle-insect)'s Process Editor
+## 5. [Turtle-Insect](https://github.com/turtle-insect)'s Process Editor
 Live editing of the game. Only works in PC.
 `I haven't used this one, so I can't add substantial commentary`
 
@@ -83,11 +95,11 @@ Live editing of the game. Only works in PC.
 **English Translations:**
 * ([WillaGreyLala](https://gbatemp.net/members/willagreylala.563646/)) [Update 2](https://gbatemp.net/threads/dragon-quest-builders-2-save-editor-pc-steam.558947/post-9816732)
 
-## 5. [Cheat engine table thread](https://fearlessrevolution.com/viewtopic.php?t=11043)
+## 6. [Cheat engine table thread](https://fearlessrevolution.com/viewtopic.php?t=11043)
 `Adding for completion sake but I haven't used it either and I believe it's been made obsolete by the process editor`
 
 # File editors
-## 6. [Turtle-Insect](https://github.com/turtle-insect)'s LINKDATA Browser
+## 7. [Turtle-Insect](https://github.com/turtle-insect)'s LINKDATA Browser
 
 Allows editing of the linkdata by extracting and reinjecting the files.
 
@@ -122,5 +134,10 @@ As of right now this proyect does not support item editing (as the python script
 ### ·Text Files: 
 *There is an old obsolete tool for translation: https://gbatemp.net/threads/dragon-quest-builders-2.528161/*
 For text editing the best tool that exists is the [script dump](https://drive.google.com/file/d/1b3XCs_ssjch-EkvYdMCCxm9IuEuiZJrs/view). You can use that to cross reference and find the text you want. Numbers vary between versions.
+
+
+## Misc. data:
+- Look at this [thread](https://gbatemp.net/threads/dragon-quest-builders-2-save-editor-pc-steam.558947), it has a lot of info.
+
 
 `I completely ran out of steam. I'll try to add more later.`

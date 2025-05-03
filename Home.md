@@ -60,11 +60,11 @@ There are 3 programs. Each one edits a different type of file from the save.
 * https://drive.google.com/file/d/1diJ3sDOwkZy73-UEFoE7jGkrEgWjYzcr/view
 
 ## 2. [Default-Kramer](https://github.com/turtle-insect)'s Hermit's Heresy tools
-Allows you to edit the STGDAT files using drawing programs for big scale island modification.`Add here whichever description you'd like, since I'm sure you know your program far more than what I could ever know ^-^`
+Allows you to edit the STGDAT files using drawing programs for big scale island modification.
 
 ### Main Program: https://github.com/default-kramer/HermitsHeresy
 
-**Guide:** Right here!
+**Guide:** https://dqb-forever.com/hermits-heresy/
 
 ## 3. [Mugafo](https://github.com/turtle-insect)'s Chunk Editor
 Allows you to edit the STGDAT chunk data block by block. Inspired by the flattener in Turtle-Insect's save editor.

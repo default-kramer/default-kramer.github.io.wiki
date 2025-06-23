@@ -3,13 +3,15 @@ Welcome to the default-kramer.github.io wiki!
 
 ***
 `//I am not a native english speaker so there might be typos in this`
+
+`LATEST EDIT: 23/6/2025`
 ***
 ## How save data works
 
 The save data is stored in different files:
 * CMNDAT.BIN : Holds general info. Items (inventory and general item data), player stats and equipment,current island, NPC data, blueprints, recipes, crop states, party, island minimaps, and more.
 * SCSHDAT.BIN : Saves the pictures in the in-game gallery.
-* STGDATXX.BIN : Saves island info. Each island has its own ID (List below). It holds information like gratitude points, weather, time, blocks, chunk number, and more.
+* STGDATXX.BIN : Saves island info. Each island has its own ID (List below). It holds information like gratitude points, weather, time, blocks, chunk number, and more. ([Here's a list on all the mem allocation of the stgdat.](https://github.com/Sapphire645/DQB2IslandEditor/wiki/Info-on-all-memory-allocations-on-the-STGDATs))
 * AUTOCMNDAT.BIN, AUTOSTGDAT.BIN : Autosave. Functions the exact same way as normal saves do.
 
 Here's the list of IDs for the STGDAT files:
@@ -66,7 +68,7 @@ Allows you to edit the STGDAT files using drawing programs for big scale island 
 
 **Guide:** https://dqb-forever.com/hermits-heresy/
 
-## 3. [Mugafo](https://github.com/turtle-insect)'s Chunk Editor
+## 3. [Mugafo](https://github.com/Mugafo)'s Chunk Editor
 Allows you to edit the STGDAT chunk data block by block. Inspired by the flattener in Turtle-Insect's save editor.
 
 ### Main Program: https://github.com/Mugafo/DQB2ChunkEditor
@@ -84,9 +86,19 @@ Not a save editor per say, but it is a save extracting tool. Gets all of the min
 
 ### Main Program: https://github.com/Sapphire645/DQB2MinimapExporter
 
+## 5. DQB2 Island Editor
+This is a rework of the Chunk Editor + fork. It will include the functionalities of the Chunk Editor, plus the functionality of the minimap exporter and a minimap editor. It is unreleased as of right now.
+
+### Main Program: https://github.com/Sapphire645/DQB2IslandEditor
+
+## 6. [Playinful](https://github.com/playinful)'s Eye of Rubiss
+This program is an island editor tool that renders the island in full 3d. Still in current development and unreleased as of right now.
+
+### Main Program: https://github.com/playinful/DQB2_WorldEdit
+
 # Process editors
 
-## 5. [Turtle-Insect](https://github.com/turtle-insect)'s Process Editor
+## 7. [Turtle-Insect](https://github.com/turtle-insect)'s Process Editor
 Live editing of the game. Only works in PC.
 `I haven't used this one, so I can't add substantial commentary`
 
@@ -95,11 +107,11 @@ Live editing of the game. Only works in PC.
 **English Translations:**
 * ([WillaGreyLala](https://gbatemp.net/members/willagreylala.563646/)) [Update 2](https://gbatemp.net/threads/dragon-quest-builders-2-save-editor-pc-steam.558947/post-9816732)
 
-## 6. [Cheat engine table thread](https://fearlessrevolution.com/viewtopic.php?t=11043)
+## 8. [Cheat engine table thread](https://fearlessrevolution.com/viewtopic.php?t=11043)
 `Adding for completion sake but I haven't used it either and I believe it's been made obsolete by the process editor`
 
 # File editors
-## 7. [Turtle-Insect](https://github.com/turtle-insect)'s LINKDATA Browser
+## 9. [Turtle-Insect](https://github.com/turtle-insect)'s LINKDATA Browser
 
 Allows editing of the linkdata by extracting and reinjecting the files.
 

@@ -96,9 +96,14 @@ This program is an island editor tool that renders the island in full 3d. Still 
 
 ### Main Program: https://github.com/playinful/DQB2_WorldEdit
 
+## 7. DQB2 NPC Viewer
+This program is a specialized NPC editor, that uses the in-game models to display the look of NPCs when editing.
+
+### Main Program: https://github.com/Sapphire645/DQB2NPCViewer
+
 # Process editors
 
-## 7. [Turtle-Insect](https://github.com/turtle-insect)'s Process Editor
+## 8. [Turtle-Insect](https://github.com/turtle-insect)'s Process Editor
 Live editing of the game. Only works in PC.
 `I haven't used this one, so I can't add substantial commentary`
 
@@ -107,11 +112,11 @@ Live editing of the game. Only works in PC.
 **English Translations:**
 * ([WillaGreyLala](https://gbatemp.net/members/willagreylala.563646/)) [Update 2](https://gbatemp.net/threads/dragon-quest-builders-2-save-editor-pc-steam.558947/post-9816732)
 
-## 8. [Cheat engine table thread](https://fearlessrevolution.com/viewtopic.php?t=11043)
+## 9. [Cheat engine table thread](https://fearlessrevolution.com/viewtopic.php?t=11043)
 `Adding for completion sake but I haven't used it either and I believe it's been made obsolete by the process editor`
 
 # File editors
-## 9. [Turtle-Insect](https://github.com/turtle-insect)'s LINKDATA Browser
+## 10. [Turtle-Insect](https://github.com/turtle-insect)'s LINKDATA Browser
 
 Allows editing of the linkdata by extracting and reinjecting the files.
 

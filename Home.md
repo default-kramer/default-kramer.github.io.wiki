@@ -4,7 +4,7 @@ Welcome to the default-kramer.github.io wiki!
 ***
 `//I am not a native english speaker so there might be typos in this`
 
-`LATEST EDIT: 23/6/2025`
+`LATEST EDIT: 9/9/2025`
 ***
 ## How save data works
 

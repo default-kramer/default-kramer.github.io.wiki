@@ -150,7 +150,7 @@ As of right now this proyect does not support item editing (as the python script
 
 ### ·Text Files: 
 *There is an old obsolete tool for translation: https://gbatemp.net/threads/dragon-quest-builders-2.528161/*
-For text editing the best tool that exists is the [script dump](https://drive.google.com/file/d/1b3XCs_ssjch-EkvYdMCCxm9IuEuiZJrs/view). You can use that to cross reference and find the text you want. Numbers vary between versions.
+For text editing the best tool that exists is the [script dump](https://drive.google.com/file/d/1b3XCs_ssjch-EkvYdMCCxm9IuEuiZJrs/view). You can use that to cross reference and find the text you want. Numbers vary between versions.<br>
 UPDATE: [There is a program now](https://github.com/Sapphire645/DQB2TextEditor). It's unreleased as of now but if you build it it should work fine.
 
 
